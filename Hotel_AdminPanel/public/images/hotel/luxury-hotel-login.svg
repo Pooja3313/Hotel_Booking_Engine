@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+  <!-- Background -->
+  <rect width="500" height="500" fill="#f8f9fa"/>
+  
+  <!-- Hotel Building -->
+  <rect x="100" y="50" width="300" height="350" fill="#1a365d" rx="5"/>
+  
+  <!-- Windows -->
+  <rect x="120" y="80" width="50" height="60" fill="#90cdf4" rx="2"/>
+  <rect x="190" y="80" width="50" height="60" fill="#90cdf4" rx="2"/>
+  <rect x="260" y="80" width="50" height="60" fill="#90cdf4" rx="2"/>
+  <rect x="330" y="80" width="50" height="60" fill="#90cdf4" rx="2"/>
+  
+  <rect x="120" y="160" width="50" height="60" fill="#90cdf4" rx="2"/>
+  <rect x="190" y="160" width="50" height="60" fill="#90cdf4" rx="2"/>
+  <rect x="260" y="160" width="50" height="60" fill="#90cdf4" rx="2"/>
+  <rect x="330" y="160" width="50" height="60" fill="#90cdf4" rx="2"/>
+  
+  <rect x="120" y="240" width="50" height="60" fill="#90cdf4" rx="2"/>
+  <rect x="190" y="240" width="50" height="60" fill="#90cdf4" rx="2"/>
+  <rect x="260" y="240" width="50" height="60" fill="#90cdf4" rx="2"/>
+  <rect x="330" y="240" width="50" height="60" fill="#90cdf4" rx="2"/>
+  
+  <!-- Hotel Entrance -->
+  <rect x="200" y="320" width="100" height="80" fill="#4a5568"/>
+  <rect x="230" y="320" width="40" height="80" fill="#2d3748"/>
+  
+  <!-- Hotel Sign -->
+  <rect x="175" y="30" width="150" height="40" fill="#f6ad55" rx="5"/>
+  <text x="250" y="57" font-family="Arial" font-size="24" fill="#1a365d" text-anchor="middle" font-weight="bold">HOTEL</text>
+  
+  <!-- Stars -->
+  <polygon points="200,25 203,32 210,32 205,37 207,44 200,40 193,44 195,37 190,32 197,32" fill="#f6e05e"/>
+  <polygon points="225,25 228,32 235,32 230,37 232,44 225,40 218,44 220,37 215,32 222,32" fill="#f6e05e"/>
+  <polygon points="250,25 253,32 260,32 255,37 257,44 250,40 243,44 245,37 240,32 247,32" fill="#f6e05e"/>
+  <polygon points="275,25 278,32 285,32 280,37 282,44 275,40 268,44 270,37 265,32 272,32" fill="#f6e05e"/>
+  <polygon points="300,25 303,32 310,32 305,37 307,44 300,40 293,44 295,37 290,32 297,32" fill="#f6e05e"/>
+  
+  <!-- Person with Luggage -->
+  <circle cx="120" y="420" r="20" fill="#4a5568"/>
+  <rect x="110" y="440" width="20" height="30" fill="#4a5568"/>
+  <rect x="100" y="450" width="10" height="20" fill="#4a5568"/>
+  <rect x="130" y="450" width="10" height="20" fill="#4a5568"/>
+  <rect x="140" y="420" width="30" height="40" fill="#f6ad55" rx="3"/>
+  
+  <!-- Bellhop -->
+  <circle cx="380" y="420" r="20" fill="#4a5568"/>
+  <rect x="370" y="440" width="20" height="30" fill="#e53e3e"/>
+  <rect x="360" y="450" width="10" height="20" fill="#4a5568"/>
+  <rect x="390" y="450" width="10" height="20" fill="#4a5568"/>
+  <rect x="365" y="390" width="30" height="10" fill="#f6ad55"/>
+  
+  <!-- Decorative Elements -->
+  <rect x="50" y="400" width="400" height="10" fill="#2d3748"/>
+  <rect x="50" y="410" width="400" height="5" fill="#1a365d"/>
+  
+  <!-- Palm Trees -->
+  <rect x="50" y="380" width="10" height="40" fill="#805ad5"/>
+  <path d="M55 380 C40 360 70 360 55 380" fill="#68d391"/>
+  <path d="M55 370 C35 350 75 350 55 370" fill="#68d391"/>
+  <path d="M55 360 C30 340 80 340 55 360" fill="#68d391"/>
+  
+  <rect x="440" y="380" width="10" height="40" fill="#805ad5"/>
+  <path d="M445 380 C430 360 460 360 445 380" fill="#68d391"/>
+  <path d="M445 370 C425 350 465 350 445 370" fill="#68d391"/>
+  <path d="M445 360 C420 340 470 340 445 360" fill="#68d391"/>
+</svg>

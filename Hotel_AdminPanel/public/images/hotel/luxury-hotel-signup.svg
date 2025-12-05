@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+  <!-- Background -->
+  <rect width="500" height="500" fill="#f8f9fa"/>
+  
+  <!-- Hotel Building -->
+  <rect x="100" y="80" width="300" height="320" fill="#2c5282" rx="5"/>
+  
+  <!-- Windows -->
+  <rect x="120" y="110" width="40" height="50" fill="#bee3f8" rx="2"/>
+  <rect x="180" y="110" width="40" height="50" fill="#bee3f8" rx="2"/>
+  <rect x="240" y="110" width="40" height="50" fill="#bee3f8" rx="2"/>
+  <rect x="300" y="110" width="40" height="50" fill="#bee3f8" rx="2"/>
+  
+  <rect x="120" y="180" width="40" height="50" fill="#bee3f8" rx="2"/>
+  <rect x="180" y="180" width="40" height="50" fill="#bee3f8" rx="2"/>
+  <rect x="240" y="180" width="40" height="50" fill="#bee3f8" rx="2"/>
+  <rect x="300" y="180" width="40" height="50" fill="#bee3f8" rx="2"/>
+  
+  <rect x="120" y="250" width="40" height="50" fill="#bee3f8" rx="2"/>
+  <rect x="180" y="250" width="40" height="50" fill="#bee3f8" rx="2"/>
+  <rect x="240" y="250" width="40" height="50" fill="#bee3f8" rx="2"/>
+  <rect x="300" y="250" width="40" height="50" fill="#bee3f8" rx="2"/>
+  
+  <!-- Hotel Entrance -->
+  <rect x="200" y="320" width="100" height="80" fill="#4a5568"/>
+  <rect x="230" y="320" width="40" height="80" fill="#2d3748"/>
+  
+  <!-- Awning -->
+  <path d="M180 320 L320 320 L300 290 L200 290 Z" fill="#ed8936"/>
+  
+  <!-- Hotel Sign -->
+  <rect x="175" y="50" width="150" height="40" fill="#ed8936" rx="5"/>
+  <text x="250" y="77" font-family="Arial" font-size="24" fill="#2c5282" text-anchor="middle" font-weight="bold">LUXURY HOTEL</text>
+  
+  <!-- Stars -->
+  <polygon points="200,40 203,47 210,47 205,52 207,59 200,55 193,59 195,52 190,47 197,47" fill="#ecc94b"/>
+  <polygon points="225,40 228,47 235,47 230,52 232,59 225,55 218,59 220,52 215,47 222,47" fill="#ecc94b"/>
+  <polygon points="250,40 253,47 260,47 255,52 257,59 250,55 243,59 245,52 240,47 247,47" fill="#ecc94b"/>
+  <polygon points="275,40 278,47 285,47 280,52 282,59 275,55 268,59 270,52 265,47 272,47" fill="#ecc94b"/>
+  <polygon points="300,40 303,47 310,47 305,52 307,59 300,55 293,59 295,52 290,47 297,47" fill="#ecc94b"/>
+  
+  <!-- Concierge -->
+  <circle cx="400" y="420" r="20" fill="#4a5568"/>
+  <rect x="390" y="440" width="20" height="30" fill="#2c5282"/>
+  <rect x="380" y="450" width="10" height="20" fill="#4a5568"/>
+  <rect x="410" y="450" width="10" height="20" fill="#4a5568"/>
+  <rect x="385" y="390" width="30" height="10" fill="#ed8936"/>
+  
+  <!-- Guest with Suitcase -->
+  <circle cx="100" y="420" r="20" fill="#4a5568"/>
+  <rect x="90" y="440" width="20" height="30" fill="#4a5568"/>
+  <rect x="80" y="450" width="10" height="20" fill="#4a5568"/>
+  <rect x="110" y="450" width="10" height="20" fill="#4a5568"/>
+  <rect x="120" y="420" width="30" height="40" fill="#ed8936" rx="3"/>
+  
+  <!-- Reception Desk -->
+  <rect x="150" y="420" width="200" height="30" fill="#2c5282" rx="3"/>
+  <rect x="160" y="410" width="180" height="10" fill="#4a5568"/>
+  
+  <!-- Decorative Elements -->
+  <rect x="50" y="400" width="400" height="5" fill="#2d3748"/>
+  <rect x="50" y="405" width="400" height="5" fill="#2c5282"/>
+  
+  <!-- Potted Plants -->
+  <rect x="60" y="380" width="15" height="20" fill="#ed8936" rx="2"/>
+  <path d="M67.5 380 C55 360 80 360 67.5 380" fill="#68d391"/>
+  <path d="M67.5 370 C50 350 85 350 67.5 370" fill="#68d391"/>
+  
+  <rect x="425" y="380" width="15" height="20" fill="#ed8936" rx="2"/>
+  <path d="M432.5 380 C420 360 445 360 432.5 380" fill="#68d391"/>
+  <path d="M432.5 370 C415 350 450 350 432.5 370" fill="#68d391"/>
+  
+  <!-- Chandelier -->
+  <path d="M250 150 L230 180 L270 180 Z" fill="#ecc94b" opacity="0.8"/>
+  <rect x="245" y="130" width="10" height="20" fill="#4a5568"/>
+</svg>
